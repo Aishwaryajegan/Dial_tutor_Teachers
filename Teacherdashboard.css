@@ -1,0 +1,20 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fa;
+}
+
+.custom-teacher{
+  background: linear-gradient(48deg, #d16363, #dc3545);
+}
+.custom-pending{
+  
+    background: linear-gradient(45deg, #be75bb, #855c99);
+}
+.custom-student{
+  background: linear-gradient(45deg, #2a932bcc, #25792c);
+}
+.custom-profit{
+      background: linear-gradient(45deg, #716767, #ee9843d6);
+}

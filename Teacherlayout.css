@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fa;
+}
+.sidebar {
+  background-color: #1e1e2f;
+  color: white;
+  min-height: 100vh;
+}
+
+.sidebar .nav-link {
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+.sidebar .nav-link:hover {
+  color: #fff;
+  background-color: #343a40;
+  border-radius: 5px;
+}
+
+.content {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
